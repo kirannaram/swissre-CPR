@@ -1,0 +1,6 @@
+.app-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 28px; background: var(--bg); border-bottom: 1px solid var(--border);
+}
+.app-header-greet { font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.app-header-actions { display: flex; align-items: center; gap: 14px; }

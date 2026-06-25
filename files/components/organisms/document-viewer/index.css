@@ -1,0 +1,32 @@
+.document-viewer { display: grid; grid-template-columns: 280px 1fr; gap: 20px; }
+
+.doc-list { display: flex; flex-direction: column; gap: 10px; }
+.doc-card {
+  display: flex; align-items: center; gap: 10px; padding: 12px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  cursor: pointer;
+}
+.doc-card.active { border-color: var(--accent); }
+.doc-card-icon { color: var(--accent); }
+.doc-card-info { flex: 1; min-width: 0; }
+.doc-card-name { font-size: .85rem; font-weight: 600; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.doc-card-meta { font-size: .72rem; color: var(--muted); }
+
+.doc-viewport { display: flex; flex-direction: column; gap: 14px; }
+.doc-toolbar { display: flex; align-items: center; justify-content: space-between; }
+.doc-toolbar-title { font-weight: 700; color: var(--text); }
+.doc-toolbar-actions { display: flex; gap: 8px; }
+
+.doc-page-strip { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0; }
+.doc-page-thumb {
+  flex-shrink: 0; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--muted); font-size: .72rem; cursor: pointer;
+}
+.doc-page-thumb.active { border-color: var(--accent); color: var(--accent); }
+
+.doc-page-canvas {
+  flex: 1; min-height: 320px; background: var(--surface); border: 1px dashed var(--border);
+  border-radius: 12px; display: flex; align-items: center; justify-content: center;
+  color: var(--muted); font-family: var(--font-code); font-size: .85rem;
+}
+.doc-empty { color: var(--muted); padding: 40px; text-align: center; }

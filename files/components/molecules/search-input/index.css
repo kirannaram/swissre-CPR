@@ -1,0 +1,11 @@
+.search-input {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  padding: 8px 12px; min-width: 220px;
+}
+.search-input-icon { color: var(--muted); }
+.search-input-field {
+  flex: 1; border: none; outline: none; background: transparent;
+  color: var(--text); font-family: var(--font); font-size: .85rem;
+}
+.search-input-field::placeholder { color: var(--muted); }

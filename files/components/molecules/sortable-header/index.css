@@ -1,0 +1,8 @@
+.sortable-header {
+  display: flex; align-items: center; gap: 6px; background: none; border: none;
+  cursor: pointer; font-family: var(--font); font-size: .78rem; font-weight: 600;
+  color: var(--muted); padding: 0; text-transform: uppercase; letter-spacing: .03em;
+}
+.sortable-header:hover { color: var(--text); }
+.sortable-header.active { color: var(--accent); }
+.sort-idle { opacity: .5; }

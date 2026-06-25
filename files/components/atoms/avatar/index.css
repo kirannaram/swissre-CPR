@@ -1,0 +1,5 @@
+.avatar {
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%; background: var(--accent); color: #fff;
+  font-weight: 700; font-family: var(--font); flex-shrink: 0;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClaimsOS — Insurance Claims Workspace</title>
+
+  <!-- Shell styles only — component CSS injected by bootstrap.js via manifest -->
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="core/error-boundary.css" />
+
+  <!-- Material Icons font, used by atoms/icon -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+</head>
+<body>
+
+  <!-- App shell: collapsible sidebar | (header + routed content) -->
+  <div id="app-shell">
+    <aside id="sidebar-root"></aside>
+    <div id="main-col">
+      <header id="header-root"></header>
+      <div id="loader-bar"></div>
+      <div id="container"></div>
+    </div>
+  </div>
+
+  <!-- Core engine — ORDER MATTERS -->
+  <script src="core/error-boundary.js"></script>
+  <script src="core/security.js"></script>
+  <script src="core/manifest.js"></script>
+  <script src="core/store.js"></script>
+  <script src="core/memo.js"></script>
+  <script src="core/vdom.js"></script>
+  <script src="core/template-loader.js"></script>
+  <script src="core/view-loader.js"></script>
+
+  <!-- Shared logic (pure, no DOM) -->
+  <script src="components/shared/script-loader.js"></script>
+  <script src="components/shared/template-cache.js"></script>
+  <script src="components/shared/rbac.js"></script>
+
+  <!-- Atoms -->
+  <script src="components/atoms/button/index.js"></script>
+  <script src="components/atoms/badge/index.js"></script>
+  <script src="components/atoms/avatar/index.js"></script>
+  <script src="components/atoms/icon/index.js"></script>
+
+  <!-- Molecules -->
+  <script src="components/molecules/search-input/index.js"></script>
+  <script src="components/molecules/progress-bar/index.js"></script>
+  <script src="components/molecules/toast/index.js"></script>
+  <script src="components/molecules/role-switcher/index.js"></script>
+  <script src="components/molecules/sortable-header/index.js"></script>
+
+  <!-- Shell organisms (persistent across every view) -->
+  <script src="components/organisms/sidebar-nav/index.js"></script>
+  <script src="components/organisms/app-header/index.js"></script>
+
+  <!-- everything else (DataGrid, DocumentViewer, etc) is lazy-loaded per page -->
+  <script src="components/nav/nav.js"></script>
+  <script src="core/bootstrap.js"></script>
+
+</body>
+</html>

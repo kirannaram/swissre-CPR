@@ -1,0 +1,13 @@
+.dashboard-view .page-title { font-size: 1.6rem; font-weight: 700; color: var(--text); }
+.dashboard-view .page-sub { color: var(--muted); font-size: .9rem; }
+.dashboard-view .grid-mount { display: block; }
+
+.dashboard-view .stats-card {
+  display: flex; align-items: center; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 14px; padding: 20px 8px;
+}
+.dashboard-view .stats-card-divider { width: 1px; align-self: stretch; background: var(--border); }
+.dashboard-view .claims-card-content {   border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: #fff;
+  padding: 15px;}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Organisms.DataGrid</title>
+</head>
+<body>
+  <!-- rows in .grid-rows-mount are rendered separately via vdom, see index.js -->
+  <template id="organism-data-grid">
+    <div class="data-grid">
+      <div class="grid-toolbar">
+        <span class="grid-row-count"></span>
+        <div class="grid-toolbar-filters">
+          <div class="grid-search-slot"></div>
+          <label class="grid-sort-by">
+            <span class="grid-sort-by-label">Sort by:</span>
+            <select class="grid-sort-by-select" aria-label="Sort by"></select>
+          </label>
+        </div>
+      </div>
+      <div class="grid-header">
+        <div class="grid-cell grid-cell-claimant grid-header-slot" data-sort-key="claimant"></div>
+        <div class="grid-cell grid-header-slot" data-sort-key="company"></div>
+        <div class="grid-cell">Phone Number</div>
+        <div class="grid-cell grid-cell-email">Email</div>
+        <div class="grid-cell grid-header-slot" data-sort-key="country"></div>
+        <div class="grid-cell grid-cell-status grid-header-slot" data-sort-key="status"></div>
+      </div>
+      <div class="grid-scroll">
+        <div class="grid-rows-mount"></div>
+      </div>
+    </div>
+  </template>
+</body>
+</html>

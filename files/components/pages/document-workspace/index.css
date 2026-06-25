@@ -1,0 +1,10 @@
+.document-workspace-view .back-link {
+  align-self: flex-start; background: none; border: none; color: var(--accent);
+  font-size: .85rem; cursor: pointer; padding: 0;
+}
+.document-workspace-view .page-title { font-size: 1.4rem; font-weight: 700; color: var(--text); }
+.document-workspace-view .toast-slot:empty { display: none; }
+.document-workspace-view .progress-mount { padding: 40px 0; }
+.document-workspace-view .workspace-mount { display: flex; gap: 20px; align-items: flex-start; }
+.document-workspace-view .workspace-viewer-mount { flex: 1; min-width: 0; }
+.document-workspace-view .workspace-panel-mount { width: 300px; flex-shrink: 0; }

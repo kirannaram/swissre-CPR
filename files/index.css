@@ -1,0 +1,43 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:      #f5f6fb;
+  --surface: #ffffff;
+  --border:  #e7e8f0;
+  --text:    #1c1e2b;
+  --muted:   #8a8da6;
+  --accent:  #6c63f5;
+  --accent-hover: #5a52e0;
+  --danger:  #f05a5a;
+  --ok:      #18a878;
+  --font:    system-ui, -apple-system, sans-serif;
+  --font-code: 'JetBrains Mono', monospace;
+}
+
+body { background: var(--bg); color: var(--text); font-family: var(--font); }
+
+/* App shell layout: collapsible sidebar | (header + content) */
+#app-shell { display: flex; min-height: 100vh; }
+#main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+
+/* Loader bar */
+#loader-bar { height: 2px; background: transparent; transition: background .1s; }
+#loader-bar.loading { background: var(--accent); animation: loaderAnim 1s infinite; }
+#loader-bar.done    { background: var(--ok); }
+@keyframes loaderAnim { 0%,100%{opacity:.4} 50%{opacity:1} }
+
+/* Routed content */
+#container { padding: 24px 28px; flex: 1; }
+
+/* Skeleton loader */
+.skeleton {
+  background: linear-gradient(90deg, var(--surface) 25%, var(--border) 50%, var(--surface) 75%);
+  background-size: 200% 100%;
+  border-radius: 6px;
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+
+/* View root (used by page components) */
+.view-root { display: flex; flex-direction: column; gap: 20px; }
+.view-footer { display: flex; justify-content: space-between; padding-top: 16px; font-size: .75rem; color: var(--muted); border-top: 1px solid var(--border); }

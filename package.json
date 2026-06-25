@@ -1,0 +1,16 @@
+{
+  "name": "ai-test-app",
+  "version": "1.0.0",
+  "description": "Zero-dependency component-based SPA built on the CPR framework",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0",
+    "husky": "^9.0.0"
+  }
+}
